@@ -1,0 +1,10 @@
+{
+  "name": "allmanga-api",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "files": [
+    "src"
+  ],
+  "license": "MIT"
+}
